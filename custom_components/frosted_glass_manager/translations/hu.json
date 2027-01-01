@@ -1,0 +1,28 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Frosted Glass témakezelő",
+                "description": "A témakezelő beállításához kattints a Küldés gombra."
+            }
+        },
+        "abort": {
+            "single_instance_allowed": "A Frosted Glass Managerből csak egy példány állítható be."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Téma testreszabása",
+                "description": "Módosítsd a színeket és a háttereket. A módosítások visszavonásához jelöld be az „Alapértékek visszaállítása” lehetőséget.",
+                "data": {
+                    "light_primary_color": "Világos mód: elsődleges szín",
+                    "light_background_url": "Világos mód: háttérkép URL-je",
+                    "dark_primary_color": "Sötét mód: elsődleges szín",
+                    "dark_background_url": "Sötét mód: háttérkép URL-je",
+                    "reset_defaults": "Alapértékek visszaállítása (jelöld be, majd küldd el)"
+                }
+            }
+        }
+    }
+}
